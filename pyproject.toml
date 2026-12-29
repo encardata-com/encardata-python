@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "encardata"
+version = "0.1.0"
+description = "Encar API client: Encar.com (Korea) used cars as JSON - prices, HD photos, options, inspection and insurance history, VIN."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "encardata.com", email = "support@encardata.com" }]
+keywords = ["encar", "encar api", "encar.com", "korean used cars", "korea car export", "car listings", "hyundai", "kia", "genesis", "vin", "car data api", "encar scraper"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://encardata.com/encar-api"
+Documentation = "https://api.encardata.com/v1/docs"
+"API reference (OpenAPI)" = "https://api.encardata.com/v1/openapi.json"
+Source = "https://github.com/encardata-com/encardata-python"
+Issues = "https://github.com/encardata-com/encardata-python/issues"
+Status = "https://encardata.com/status"
+
+[project.scripts]
+encardata = "encardata.__main__:main"
+
+[tool.hatch.build.targets.sdist]
+core-metadata-version = "2.4"
+include = ["src", "tests", "examples", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.hatch.build.targets.wheel]
+core-metadata-version = "2.4"
+packages = ["src/encardata"]
