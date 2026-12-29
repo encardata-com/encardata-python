@@ -146,6 +146,7 @@ encardata car 39561234 --encar
 ## Links
 
 - Encar API overview: https://encardata.com/encar-api
+- Guide and recipes for this client: https://encar.dev/python/
 - Interactive docs: https://api.encardata.com/v1/docs
 - OpenAPI spec: https://api.encardata.com/v1/openapi.json
 - JavaScript / TypeScript client: https://github.com/encardata-com/encardata-js
